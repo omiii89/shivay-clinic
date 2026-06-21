@@ -1,6 +1,10 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
+import { Toaster } from '@/components/ui/sonner'
+import { SiteHeader } from '@/components/site-header'
+import { SiteFooter } from '@/components/site-footer'
+import { FloatingActions } from '@/components/floating-actions'
 import './globals.css'
 
 const geistSans = Geist({ variable: '--font-geist-sans', subsets: ['latin'] })
@@ -10,8 +14,21 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'v0 App',
-  description: 'Created with v0',
+  title: {
+    default: 'Shivay Acupuncture & Physio Spine Rehab | Chalisgaon',
+    template: '%s | Shivay Acupuncture & Physio Spine Rehab',
+  },
+  description:
+    'Expert acupuncture, physiotherapy and spine rehabilitation in Chalisgaon, Maharashtra. Natural healing for a pain-free life. Rated 5.0 with 50+ reviews. Book your appointment today.',
+  keywords: [
+    'acupuncture Chalisgaon',
+    'physiotherapy Chalisgaon',
+    'spine rehabilitation',
+    'back pain treatment',
+    'cervical pain treatment',
+    'sciatica treatment',
+    'Shivay Acupuncture',
+  ],
   generator: 'v0.app',
   icons: {
     icon: [
@@ -46,9 +63,16 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="font-sans antialiased">
-        {children}
+    <html
+      lang="en"
+      className={`light ${geistSans.variable} ${geistMono.variable}`}
+    >
+      <body className="bg-background font-sans antialiased">
+        <SiteHeader />
+        <main className="min-h-screen">{children}</main>
+        <SiteFooter />
+        <FloatingActions />
+        <Toaster richColors position="top-center" />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
