@@ -49,12 +49,37 @@ function getCurrentLang(): string {
   return match ? decodeURIComponent(match[1]) : 'en'
 }
 
-function applyTranslation(lang: string): boolean {
-  const combo = document.querySelector<HTMLSelectElement>('.goog-te-combo')
-  if (!combo) return false
-  combo.value = lang === 'en' ? '' : lang
-  combo.dispatchEvent(new Event('change'))
-  return true
+function setGoogleTranslateCookie(lang: string): void {
+  // Clear all existing googtrans cookies
+  document.cookie = 'googtrans=;path=/;expires=Thu, 01 Jan 1970 00:00:00 UTC;'
+  
+  // Set new cookie if not English
+  if (lang !== 'en') {
+    document.cookie = `googtrans=/en/${lang};path=/;max-age=31536000`
+  }
+}
+
+function applyTranslation(lang: string): void {
+  console.log('[v0] Applying translation to:', lang)
+  
+  // Method 1: Use Google Translate API if available
+  if (window.google?.translate) {
+    try {
+      window.google.translate.TranslateElement(
+        {
+          pageLanguage: 'en',
+          autoDisplay: false,
+        },
+        'google_translate_element',
+      )
+    } catch (e) {
+      console.log('[v0] Could not reinitialize via API')
+    }
+  }
+  
+  // Method 2: Set cookie and reload (fallback)
+  setGoogleTranslateCookie(lang)
+  window.location.reload()
 }
 
 export function LanguageSwitcher() {
@@ -92,14 +117,7 @@ export function LanguageSwitcher() {
   function handleChange(e: React.ChangeEvent<HTMLSelectElement>) {
     const next = e.target.value
     setLang(next)
-    // The Google combo may not be mounted instantly; retry briefly.
-    let attempts = 0
-    const tryApply = () => {
-      if (applyTranslation(next) || attempts > 20) return
-      attempts += 1
-      setTimeout(tryApply, 150)
-    }
-    tryApply()
+    applyTranslation(next)
   }
 
   return (
