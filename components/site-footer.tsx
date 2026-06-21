@@ -1,13 +1,10 @@
 import Link from 'next/link'
+import { Clock, MapPin, Phone, Stethoscope } from 'lucide-react'
 import {
-  Clock,
-  Facebook,
-  Instagram,
-  MapPin,
-  Phone,
-  Stethoscope,
-  Youtube,
-} from 'lucide-react'
+  FacebookIcon,
+  InstagramIcon,
+  YoutubeIcon,
+} from '@/components/social-icons'
 import { clinic, navLinks } from '@/lib/site-data'
 
 export function SiteFooter() {
@@ -33,21 +30,21 @@ export function SiteFooter() {
               aria-label="Facebook"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-background text-foreground/70 transition-colors hover:bg-primary hover:text-primary-foreground"
             >
-              <Facebook className="h-4 w-4" />
+              <FacebookIcon className="h-4 w-4" />
             </a>
             <a
               href="#"
               aria-label="Instagram"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-background text-foreground/70 transition-colors hover:bg-primary hover:text-primary-foreground"
             >
-              <Instagram className="h-4 w-4" />
+              <InstagramIcon className="h-4 w-4" />
             </a>
             <a
               href="#"
               aria-label="YouTube"
               className="flex h-9 w-9 items-center justify-center rounded-full bg-background text-foreground/70 transition-colors hover:bg-primary hover:text-primary-foreground"
             >
-              <Youtube className="h-4 w-4" />
+              <YoutubeIcon className="h-4 w-4" />
             </a>
           </div>
         </div>
