@@ -18,9 +18,9 @@ export default function ServicesPage() {
         title="Complete care for pain and mobility"
         description="We offer a full range of acupuncture and physiotherapy treatments to help you recover naturally and stay pain-free."
       />
-      <section className="bg-background py-16 lg:py-24">
+      <section className="bg-background py-10 sm:py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
             {services.map((service) => (
               <ServiceCard key={service.slug} {...service} />
             ))}

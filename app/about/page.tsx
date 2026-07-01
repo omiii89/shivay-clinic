@@ -56,8 +56,8 @@ export default function AboutPage() {
         description="At Shivay Acupuncture & Physio Spine Rehab, healing is personal. We combine proven therapies with genuine care to treat the cause of your pain."
       />
 
-      <section className="bg-background py-16 lg:py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <section className="bg-background py-10 sm:py-16 lg:py-24">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:gap-12 sm:px-6 lg:grid-cols-2 lg:px-8">
           <div className="overflow-hidden rounded-3xl border border-border shadow-lg">
             <Image
               src="/images/about-clinic.png"
@@ -96,11 +96,11 @@ export default function AboutPage() {
       </section>
 
       <section className="bg-primary text-primary-foreground">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-6 px-4 py-10 sm:gap-8 sm:px-6 sm:py-12 lg:grid-cols-4 lg:px-8">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center">
-              <p className="text-3xl font-bold sm:text-4xl">{stat.value}</p>
-              <p className="mt-1 text-sm text-primary-foreground/80">{stat.label}</p>
+              <p className="text-2xl font-bold sm:text-3xl lg:text-4xl">{stat.value}</p>
+              <p className="mt-1 text-xs text-primary-foreground/80 sm:text-sm">{stat.label}</p>
             </div>
           ))}
         </div>

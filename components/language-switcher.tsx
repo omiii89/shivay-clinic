@@ -134,7 +134,7 @@ export function LanguageSwitcher() {
         <select
           value={lang}
           onChange={handleChange}
-          className="notranslate h-9 cursor-pointer appearance-none rounded-md border border-border bg-background py-1.5 pl-8 pr-7 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-ring"
+          className="notranslate h-9 w-9 cursor-pointer appearance-none rounded-md border border-border bg-background py-1.5 pl-8 pr-1 text-sm font-medium text-foreground transition-colors hover:bg-secondary focus:outline-none focus:ring-2 focus:ring-ring sm:w-auto sm:pr-7 lg:w-auto lg:pr-7"
           translate="no"
         >
           {LANGUAGES.map((l) => (
@@ -144,7 +144,7 @@ export function LanguageSwitcher() {
           ))}
         </select>
         <svg
-          className="pointer-events-none absolute right-2 h-4 w-4 text-muted-foreground"
+          className="pointer-events-none absolute right-2 hidden h-4 w-4 text-muted-foreground sm:block"
           viewBox="0 0 20 20"
           fill="currentColor"
           aria-hidden="true"

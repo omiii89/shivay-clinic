@@ -7,7 +7,7 @@ import { reviews, clinic } from '@/lib/site-data'
 
 export function ReviewsPreview() {
   return (
-    <section className="bg-secondary/40 py-16 lg:py-24">
+    <section className="bg-secondary/40 py-10 sm:py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center gap-4 text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-primary">

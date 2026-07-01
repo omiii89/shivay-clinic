@@ -14,15 +14,15 @@ export function CtaSection() {
           Book your appointment today or call us directly. Our caring team is
           here to help you heal naturally.
         </p>
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <Button asChild size="lg" variant="secondary">
+        <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
+          <Button asChild size="lg" variant="secondary" className="w-full sm:w-auto">
             <Link href="/booking">Book Appointment</Link>
           </Button>
           <Button
             asChild
             size="lg"
             variant="outline"
-            className="border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+            className="w-full border-primary-foreground/30 bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary sm:w-auto"
           >
             <a href={`tel:${clinic.phoneRaw}`}>
               <Phone className="h-4 w-4" aria-hidden="true" />

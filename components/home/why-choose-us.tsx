@@ -35,7 +35,7 @@ const features = [
 
 export function WhyChooseUs() {
   return (
-    <section className="bg-background py-16 lg:py-24">
+    <section className="bg-background py-10 sm:py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-primary">
@@ -45,11 +45,11 @@ export function WhyChooseUs() {
             A clinic patients in Chalisgaon trust
           </h2>
         </div>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="flex items-start gap-4 rounded-2xl border border-border bg-card p-6"
+              className="flex items-start gap-3 rounded-2xl border border-border bg-card p-4 sm:gap-4 sm:p-6"
             >
               <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-primary">
                 <feature.icon className="h-5 w-5" aria-hidden="true" />
