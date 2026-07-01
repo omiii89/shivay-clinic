@@ -10,8 +10,8 @@ import { clinic, navLinks } from '@/lib/site-data'
 export function SiteFooter() {
   return (
     <footer className="border-t border-border bg-secondary/40">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-4 lg:px-8 lg:py-16">
-        <div className="lg:col-span-1">
+      <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:gap-10 lg:px-8 lg:py-16">
+        <div className="sm:col-span-2 lg:col-span-1">
           <Link href="/" className="flex items-center gap-2.5">
             <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary text-primary-foreground">
               <Stethoscope className="h-5 w-5" aria-hidden="true" />
@@ -85,7 +85,7 @@ export function SiteFooter() {
           </ul>
         </div>
 
-        <div>
+        <div className="sm:col-span-2 lg:col-span-1">
           <h3 className="text-sm font-semibold text-foreground">Visit Us</h3>
           <div className="mt-4 overflow-hidden rounded-xl border border-border">
             <iframe

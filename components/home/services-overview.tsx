@@ -6,7 +6,7 @@ import { services } from '@/lib/site-data'
 
 export function ServicesOverview() {
   return (
-    <section className="bg-secondary/40 py-16 lg:py-24">
+    <section className="bg-secondary/40 py-10 sm:py-16 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold uppercase tracking-wide text-primary">
@@ -20,7 +20,7 @@ export function ServicesOverview() {
             of therapies to relieve pain and restore movement.
           </p>
         </div>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-6 lg:grid-cols-3">
           {services.slice(0, 6).map((service) => (
             <ServiceCard key={service.slug} {...service} />
           ))}

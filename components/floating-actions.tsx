@@ -3,7 +3,7 @@ import { clinic } from '@/lib/site-data'
 
 export function FloatingActions() {
   return (
-    <div className="fixed bottom-5 right-4 z-50 flex flex-col gap-3 sm:bottom-6 sm:right-6">
+    <div className="fixed bottom-4 right-4 z-50 flex flex-col gap-2.5 sm:bottom-6 sm:right-6 sm:gap-3">
       <a
         href={`https://wa.me/${clinic.whatsapp}?text=${encodeURIComponent(
           'Hello, I would like to know more about your treatments.',
@@ -11,11 +11,11 @@ export function FloatingActions() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105"
+        className="flex h-12 w-12 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-transform hover:scale-105 sm:h-14 sm:w-14"
       >
         <svg
           viewBox="0 0 24 24"
-          className="h-7 w-7"
+          className="h-6 w-6 sm:h-7 sm:w-7"
           fill="currentColor"
           aria-hidden="true"
         >
@@ -25,9 +25,9 @@ export function FloatingActions() {
       <a
         href={`tel:${clinic.phoneRaw}`}
         aria-label="Call the clinic now"
-        className="flex h-14 w-14 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform hover:scale-105"
+        className="flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-lg transition-transform hover:scale-105 sm:h-14 sm:w-14"
       >
-        <Phone className="h-6 w-6" />
+        <Phone className="h-5 w-5 sm:h-6 sm:w-6" />
       </a>
     </div>
   )

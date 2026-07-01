@@ -19,8 +19,8 @@ export default function ContactPage() {
         description="Have a question or want to visit? Reach out and our team will be happy to assist you."
       />
 
-      <section className="bg-background py-16 lg:py-24">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <section className="bg-background py-10 sm:py-16 lg:py-24">
+        <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:gap-10 lg:px-8">
           <div className="space-y-6">
             <div className="grid gap-4 sm:grid-cols-1">
               <div className="flex items-start gap-4 rounded-2xl border border-border bg-card p-6">

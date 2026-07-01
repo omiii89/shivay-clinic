@@ -12,8 +12,8 @@ const points = [
 
 export function Intro() {
   return (
-    <section className="bg-background py-16 lg:py-24">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+    <section className="bg-background py-10 sm:py-16 lg:py-24">
+      <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:gap-12 sm:px-6 lg:grid-cols-2 lg:px-8">
         <div className="order-2 overflow-hidden rounded-3xl border border-border shadow-lg lg:order-1">
           <Image
             src="/images/therapist.png"
